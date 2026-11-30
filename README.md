@@ -40,6 +40,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer&width=100"/>
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=salievyt&theme=radical&hide_border=false" alt="Streak Stats" />
+</p>
 
 ## My skills
 
